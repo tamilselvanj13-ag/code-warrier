@@ -1,0 +1,21 @@
+# KLA i4C Hackathon — AI-Based Restoration of Degraded Images
+# Requirements for training (training notebook) and inference (inference.py).
+# Verified installable as of Aug 2026. Pinned with >= floors (not exact "=="
+# pins) for numpy/opencv/Pillow/matplotlib/tqdm so the file stays installable
+# as those packages release routine updates; pytorch-msssim is pinned exactly
+# since 1.0.0 is its only stable release. Default PyPI `torch`/`torchvision`
+# wheels on Linux already bundle CUDA, so no special --index-url is needed.
+
+torch>=2.2.0
+torchvision>=0.17.0
+numpy>=1.24.0
+opencv-python-headless>=4.9.0
+Pillow>=10.0.0
+pytorch-msssim==1.0.0
+tqdm>=4.65.0
+matplotlib>=3.7.0
+
+# --- Not required ---
+# google-colab / IPython: only used for Drive mounting and clear_output()
+# in the Colab training notebook. Not imported by inference.py and not
+# installable outside Colab — deliberately excluded.
